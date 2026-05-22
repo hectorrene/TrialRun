@@ -1,0 +1,61 @@
+name: "Feature & Architecture Design Proposal"
+description: "Submit a formal proposal for new modules, architectural changes, or system enhancements."
+title: "[FEAT]: "
+labels: ["enhancement", "needs-review"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Please use this form to document future system implementations, technical proposals, or database schema modifications prior to development.
+  - type: textarea
+    id: prerequisites
+    attributes:
+      label: Prerequisites & System Dependencies
+      placeholder: "Specify blocking issues, required prior deployments, or architectural dependencies (e.g., 'Requires completion of Issue #1')."
+    validations:
+      required: false
+  - type: textarea
+    id: business-requirements
+    attributes:
+      label: Business Requirements / Stakeholder Needs
+      placeholder: "Detail the current operational process and the specific business objective this implementation will address."
+    validations:
+      required: true
+  - type: textarea
+    id: expected-benefits
+    attributes:
+      label: Expected Operational Benefits
+      placeholder: |
+        - End-User Impact: ...
+        - Process Optimization: ...
+        - Management / Reporting: ...
+    validations:
+      required: true
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed Architecture & Implementation
+      placeholder: "Describe the technical workflow, system design, state transitions, and integration points required for this feature."
+    validations:
+      required: true
+  - type: textarea
+    id: code-context
+    attributes:
+      label: Affected Modules & Existing Codebase Context
+      placeholder: |
+        Identify existing models, views, or utilities that will be modified or leveraged:
+        - Authentication: ...
+        - Shared Utils: ...
+        - Data Models: ...
+    validations:
+      required: false
+  - type: textarea
+    id: technical-spec
+    attributes:
+      label: Software Development Specification
+      placeholder: |
+        Include relevant model structures, interface definitions, or code drafts:
+        
+
+    validations:
+      required: false

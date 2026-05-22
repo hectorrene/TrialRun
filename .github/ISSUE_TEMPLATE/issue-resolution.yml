@@ -1,0 +1,40 @@
+name: "Engineering Post-Mortem & Incident Log"
+description: "Record root cause analyses, architectural resolutions, and codebase modifications."
+title: "[POST-MORTEM]: "
+labels: ["knowledge-base", "documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Document the technical root cause and the applied resolution to establish a reliable engineering knowledge base.
+  - type: input
+    id: related-ticket
+    attributes:
+      label: Related Issue Reference
+      placeholder: "Provide the Issue number or internal reference ID (e.g., #104)."
+    validations:
+      required: true
+  - type: textarea
+    id: root-cause
+    attributes:
+      label: Root Cause Analysis (RCA)
+      placeholder: "Detail the underlying technical reason for the failure (e.g., query logic error, unhandled null reference, integration timeout)."
+    validations:
+      required: true
+  - type: textarea
+    id: solution-applied
+    attributes:
+      label: Applied Resolution & Code Modifications
+      placeholder: |
+        Describe the architectural fix or code adjustments deployed to resolve the defect:
+        
+
+    validations:
+      required: true
+  - type: textarea
+    id: future-prevention
+    attributes:
+      label: Preventive Measures
+      placeholder: "Specify recommendations to prevent recurrence (e.g., implementation of SOLID principles, new unit tests, or database constraints)."
+    validations:
+      required: false

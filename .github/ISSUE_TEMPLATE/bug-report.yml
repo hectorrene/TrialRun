@@ -1,0 +1,62 @@
+name: "Technical Bug Report"
+description: "Document system failures, integration anomalies, or unhandled exceptions."
+title: "[BUG]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Provide comprehensive technical context to facilitate efficient replication and resolution of the anomaly.
+  - type: textarea
+    id: description
+    attributes:
+      label: Defect Description
+      placeholder: "Provide a precise description of the system failure or deviation from expected behavior."
+    validations:
+      required: true
+  - type: textarea
+    id: production-context
+    attributes:
+      label: Operational Environment Context
+      placeholder: "Specify parameters such as Production Line, Shift, Active Module, or User Role involved during the failure."
+    validations:
+      required: false
+  - type: textarea
+    id: reproduction-steps
+    attributes:
+      label: Steps to Reproduce
+      placeholder: |
+        1. ...
+        2. ...
+        3. ...
+        Expected Result: ...
+        Actual Result: ...
+    validations:
+      required: true
+  - type: textarea
+    id: logs-errors
+    attributes:
+      label: System Logs & Stack Traces
+      placeholder: |
+        Include server tracebacks, API response errors, or console logs:
+        
+
+    validations:
+      required: false
+  - type: textarea
+    id: visual-evidence
+    attributes:
+      label: Visual References
+      placeholder: "Attach relevant screenshots or system outputs that illustrate the defect."
+    validations:
+      required: false
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Severity & Operational Impact
+      options:
+        - "Low (Minor UI/UX defect, core operations remain unaffected)"
+        - "Medium (Functionality degraded, requires operational workarounds)"
+        - "High (Critical system failure, halts production processes or data integrity)"
+    validations:
+      required: true
